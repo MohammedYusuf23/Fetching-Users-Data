@@ -11,7 +11,7 @@ export default function Header() {
 
         <ul className="nav-links">
           <li>
-            <Link to="/Fetching-UserDetails-From-Api">Home</Link>
+            <Link to="/Fetching-UserDetails-From-Api/">Home</Link>
           </li>
           <li>
             <Link to="/rqusers">Users Details</Link>
