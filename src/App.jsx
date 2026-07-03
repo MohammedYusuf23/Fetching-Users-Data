@@ -17,17 +17,16 @@ export default function App() {
       <QueryClientProvider client={queryClient}>
         <BrowserRouter>
           <Routes>
-            <Route path='/' element={ <Home/>} />
+            <Route path="/Fetching-UserDetails-From-Api" element={<Home />} />
             {/* <Route path='/users' element={ <Users/>} /> */}
-            <Route path='/rqusers' element={<Rqusers />} />
-            <Route path='*' element={<Error />} />
-            <Route path='/rqusers/:id' element={ <IndividualUserDetails/>} />
-            
-        </Routes>
+            <Route path="/rqusers" element={<Rqusers />} />
+            <Route path="*" element={<Error />} />
+            <Route path="/rqusers/:id" element={<IndividualUserDetails />} />
+          </Routes>
         </BrowserRouter>
 
         {/* <ReactQueryDevtools initialIsOpen={false}  position='bottom-right'/> */}
       </QueryClientProvider>
     </>
-  )
+  );
 }
