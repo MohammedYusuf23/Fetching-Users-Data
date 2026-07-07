@@ -1,5 +1,6 @@
 import Header from './Header';
-import './RqUsers.css';
+// import './RqUsers.css';
+import '../Styles/RqUsers.css'
 import { Link } from 'react-router-dom';
 import { useQuery, keepPreviousData } from '@tanstack/react-query';
 import axios from 'axios';
@@ -37,7 +38,7 @@ export default function RqUsers() {
     <div>
       <Header />
       <div className="users-container">
-        <h1 className="users-title">Users List Fetch Using UseQuery</h1>
+        <h1 className="users-title">User Details</h1>
 
         <div className="users-grid">
           {data.map((value) => (

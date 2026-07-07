@@ -1,7 +1,8 @@
 import Header from './Header';
 import { useState, useEffect } from 'react';
 import axios from 'axios';
-import './Users.css';
+// import './Users.css';
+import '../Styles/User.css'
 
 export default function Users() {
   const [isLoading, setIsLoading] = useState(true);

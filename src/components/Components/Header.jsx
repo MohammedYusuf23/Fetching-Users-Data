@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
-import './Header.css';
+// import './Header.css';
+import '../Styles/Header.css'
 
 export default function Header() {
   return (

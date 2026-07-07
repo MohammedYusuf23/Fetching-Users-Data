@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import '../Styles/Error.css'
 
 export default function Error() {
   return (
@@ -14,6 +15,7 @@ export default function Error() {
 
       <Link to="/">
         <button>Go Home</button>
+        <div className="error-icon">🚀</div>
       </Link>
     </div>
   );

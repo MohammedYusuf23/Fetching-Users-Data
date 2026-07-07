@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router-dom';
 import Header from './Header';
-import './Home.css';
+// import './Home.css';
+import '../Styles/Home.css'
 
 export default function Home() {
   const navigate = useNavigate()

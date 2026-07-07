@@ -1,13 +1,9 @@
-import './App.css'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { QueryClientProvider, QueryClient } from '@tanstack/react-query'
-// import {ReactQueryDevtools} from '@tanstack/react-query-devtools'
-import Home from './components/Home'
-// import Users from './components/Users'
-import Rqusers from './components/RqUsers'
-import Error from './components/Error'
-import IndividualUserDetails from './components/IndividualUserDetails'
-
+import Home from './components/Components/Home'
+import RqUsers from './components/Components/RqUsers'
+import Error from './components/Components/Error'
+import IndividualUserDetails from './components/Components/IndividualUserDetails'
 
 const queryClient = new QueryClient()
 export default function App() {
@@ -19,7 +15,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             {/* <Route path='/users' element={ <Users/>} /> */}
-            <Route path="/rqusers" element={<Rqusers />} />
+            <Route path="/rqusers" element={<RqUsers />} />
             <Route path="*" element={<Error />} />
             <Route path="/rqusers/:id" element={<IndividualUserDetails />} />
           </Routes>
