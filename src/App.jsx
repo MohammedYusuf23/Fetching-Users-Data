@@ -15,7 +15,7 @@ export default function App() {
   return (
     <>
       <QueryClientProvider client={queryClient}>
-        <BrowserRouter>
+        <BrowserRouter basename="/Fetching-Users-Data">
           <Routes>
             <Route path="/" element={<Home />} />
             {/* <Route path='/users' element={ <Users/>} /> */}
